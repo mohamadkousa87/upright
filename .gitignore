@@ -1,0 +1,14 @@
+# إعدادات المستخدم المحلية | local user settings
+settings.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# أدوات / مؤقتات
+.vscode/
+*.log
+
+# وثائق التصميم الداخلية | internal design docs
+docs/
